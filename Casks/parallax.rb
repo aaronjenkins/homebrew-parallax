@@ -1,6 +1,6 @@
 cask "parallax" do
-  version "1.0.0"
-  sha256 "84bfab9a68b25f866bb67678c5a65f47f2a47178864a18ea33648f6597abedf7"
+  version "1.1.0"
+  sha256 "6d9787cf83a42334a1c965d7bbf3f756253cfb793bcfd9a72c8f2ea1f8115d01"
 
   url "https://github.com/aaronjenkins/parallax/releases/download/v#{version}/Parallax-#{version}.zip"
   name "Parallax"
